@@ -1,0 +1,69 @@
+﻿{
+    "list_shops":  {
+                       "data":  [
+                                    {
+                                        "id":  "ff2d4c39-e48c-4686-85df-de452231740c",
+                                        "tenant_id":  "82d1b330-1b5a-43e1-a952-813507ba86cd",
+                                        "name":  "Verification Shop Chennai",
+                                        "address":  "T Nagar, Chennai",
+                                        "phone":  "+91-9876543210",
+                                        "geo_lat":  13.0418,
+                                        "geo_lng":  80.2341,
+                                        "geo_precision":  "UNKNOWN",
+                                        "cadence":  null,
+                                        "status":  "ACTIVE",
+                                        "created_at":  "2026-03-24T09:03:32.325763+00:00",
+                                        "updated_at":  "2026-03-24T09:03:32.325763+00:00",
+                                        "registry_initialized":  true,
+                                        "geo_lon":  0
+                                    }
+                                ]
+                   },
+    "list_dispatch_runs":  {
+                               "dispatch_runs":  [
+                                                     {
+                                                         "id":  "843c7d30-417b-4cb4-82da-73bf5c52f018",
+                                                         "tenant_id":  "82d1b330-1b5a-43e1-a952-813507ba86cd",
+                                                         "dispatch_date":  "2026-03-24",
+                                                         "status":  "PLANNED",
+                                                         "dispatch_version":  1,
+                                                         "locked_at":  null,
+                                                         "started_at":  null,
+                                                         "approved_at":  null,
+                                                         "completed_at":  null,
+                                                         "inputs_hash":  "initial_draft",
+                                                         "objective_config":  null,
+                                                         "created_by_user_id":  "061564d8-926b-40ad-bcf3-42a16ace6fcd",
+                                                         "created_at":  "2026-03-24T09:11:42.968197+00:00",
+                                                         "updated_at":  "2026-03-24T09:11:42.968197+00:00",
+                                                         "approved_by_user_id":  null,
+                                                         "execution_started_at":  null
+                                                     }
+                                                 ]
+                           },
+    "create_dispatch_run":  {
+                                "dispatch_run":  {
+                                                     "id":  "843c7d30-417b-4cb4-82da-73bf5c52f018",
+                                                     "tenant_id":  "82d1b330-1b5a-43e1-a952-813507ba86cd",
+                                                     "dispatch_date":  "2026-03-24",
+                                                     "status":  "PLANNED",
+                                                     "dispatch_version":  1,
+                                                     "locked_at":  null,
+                                                     "started_at":  null,
+                                                     "approved_at":  null,
+                                                     "completed_at":  null,
+                                                     "inputs_hash":  "initial_draft",
+                                                     "objective_config":  null,
+                                                     "created_by_user_id":  "061564d8-926b-40ad-bcf3-42a16ace6fcd",
+                                                     "created_at":  "2026-03-24T09:11:42.968197+00:00",
+                                                     "updated_at":  "2026-03-24T09:11:42.968197+00:00",
+                                                     "approved_by_user_id":  null,
+                                                     "execution_started_at":  null
+                                                 }
+                            },
+    "eligibility":  {
+                        "eligible_shops":  [
+
+                                           ]
+                    }
+}

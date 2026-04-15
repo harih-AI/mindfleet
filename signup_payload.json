@@ -1,0 +1,8 @@
+{
+    "email": "newtenant-user@mindfleet.ai",
+    "password": "SecurePassword123!",
+    "full_name": "New Tenant Admin",
+    "company_name": "New MindFleet Tenant",
+    "company_slug": "new-mindfleet-tenant",
+    "plan_id": "00000000-0000-0000-0000-000000000000"
+}

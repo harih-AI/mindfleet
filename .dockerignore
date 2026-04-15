@@ -1,0 +1,13 @@
+node_modules
+dist
+.git
+.github
+.husky
+.devcontainer
+tests
+vitest.config.ts
+*.md
+.env
+.gitignore
+AGENTS.md
+package-lock.json

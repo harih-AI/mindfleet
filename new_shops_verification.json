@@ -1,0 +1,39 @@
+﻿{
+    "mano":  {
+                 "id":  "558afad2-8796-4aa0-8bd9-c5bb3beb2daf",
+                 "tenant_id":  "82d1b330-1b5a-43e1-a952-813507ba86cd",
+                 "name":  "Mano Retail",
+                 "address":  "East Side Lane",
+                 "phone":  "+91-2222222222",
+                 "geo_lat":  13.1,
+                 "geo_lng":  80.1,
+                 "geo_precision":  "UNKNOWN",
+                 "cadence":  null,
+                 "status":  "ACTIVE",
+                 "created_at":  "2026-03-24T09:16:06.755295+00:00",
+                 "updated_at":  "2026-03-24T09:16:06.755295+00:00",
+                 "registry_initialized":  true,
+                 "geo_lon":  0
+             },
+    "eligibility":  {
+                        "eligible_shops":  [
+
+                                           ]
+                    },
+    "freshmart":  {
+                      "id":  "c756cdd9-da98-4211-a4d1-c10882e931b3",
+                      "tenant_id":  "82d1b330-1b5a-43e1-a952-813507ba86cd",
+                      "name":  "Freshmart Store",
+                      "address":  "Downtown Street",
+                      "phone":  "+91-1111111111",
+                      "geo_lat":  13,
+                      "geo_lng":  80,
+                      "geo_precision":  "UNKNOWN",
+                      "cadence":  null,
+                      "status":  "ACTIVE",
+                      "created_at":  "2026-03-24T09:16:05.794115+00:00",
+                      "updated_at":  "2026-03-24T09:16:05.794115+00:00",
+                      "registry_initialized":  true,
+                      "geo_lon":  0
+                  }
+}

@@ -1,0 +1,39 @@
+# Exported from Render on 2026-04-13T10:13:03Z
+# Updated 2026-04-15: Added JWT_SECRET, NODE_ENV, CONSOLE_ORIGIN, OPENAI_API_KEY
+version: "1"
+services:
+- type: web
+  name: mindfleet-core-api
+  runtime: docker
+  repo: https://github.com/quintt-mindfleet/mindfleet-core-api
+  plan: free
+  envVars:
+  - key: SUPABASE_ANON_PUBLIC_KEY
+    sync: false
+  - key: SUPABASE_SERVICE_ROLE_KEY
+    sync: false
+  - key: SUPABASE_URL
+    sync: false
+  # FIX-1: JWT_SECRET must be a strong random string (min 32 chars) — set in Render dashboard
+  - key: JWT_SECRET
+    sync: false
+  # FIX-2: Frontend origin for CORS — e.g. https://console.mindfleet.app
+  - key: CONSOLE_ORIGIN
+    sync: false
+  # AI gateway key — required for command interpreter and AI routes
+  - key: OPENAI_API_KEY
+    sync: false
+  # Standard
+  - key: NODE_ENV
+    value: production
+  # Legacy keys — document what these are before removing
+  # Publishable_Key: confirm if Stripe publishable key or Supabase anon key alias
+  - key: Publishable_Key
+    sync: false
+  # Internal_Key_Value: confirm purpose — suspected webhook signing secret
+  - key: Internal_Key_Value
+    sync: false
+  region: singapore
+  dockerContext: .
+  dockerfilePath: ./Dockerfile
+  autoDeployTrigger: "off"

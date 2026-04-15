@@ -1,0 +1,40 @@
+{
+  "name": "mindfleet-core-api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "mindfleet-core-api governance bootstrap",
+  "scripts": {
+    "lint:commits": "commitlint --from=HEAD~1 --to=HEAD",
+    "prepare": "node -e \"require('fs').existsSync('.git') && require('child_process').execSync('husky', {stdio: 'inherit'})\"",
+    "dev": "tsx watch src/app/server.ts",
+    "build": "tsc",
+    "start": "node dist/app/server.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^19.0.0",
+    "@commitlint/config-conventional": "^19.0.0",
+    "@types/bcrypt": "^6.0.0",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^25.3.5",
+    "@types/uuid": "^10.0.0",
+    "@vitest/coverage-v8": "^4.0.18",
+    "husky": "^9.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.2.0",
+    "@supabase/supabase-js": "^2.99.0",
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.3.1",
+    "fastify": "^5.8.2",
+    "h3-js": "^4.4.0",
+    "jsonwebtoken": "^9.0.3",
+    "pino": "^10.3.1",
+    "uuid": "^13.0.0",
+    "zod": "^4.3.6"
+  }
+}
